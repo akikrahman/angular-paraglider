@@ -2,6 +2,8 @@ logs/*
 !.gitkeep
 node_modules/
 app/lib/
+dist/
+.angular/
 tmp
 .DS_Store
 .idea
